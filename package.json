@@ -1,0 +1,30 @@
+{
+  "name": "sasiportfolio-static",
+  "version": "1.0.0",
+  "description": "Static portfolio website with admin panel for SasiShekhar Thapa",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 8000",
+    "serve": "npx serve . -p 8000",
+    "dev": "npx serve . -p 8000",
+    "build": "echo 'Static site - no build process needed'",
+    "deploy": "echo 'Ready for GitHub Pages deployment'"
+  },
+  "keywords": [
+    "portfolio",
+    "static-site",
+    "admin-panel",
+    "blog",
+    "projects",
+    "research"
+  ],
+  "author": "SasiShekhar Thapa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sasiportfolio.git"
+  },
+  "homepage": "https://yourusername.github.io/sasiportfolio",
+  "devDependencies": {},
+  "dependencies": {}
+}
